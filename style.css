@@ -1,0 +1,1089 @@
+html {
+  direction: ltr;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0px;
+}
+
+.page-1 {
+  height: 100vh;
+}
+
+.container {
+  width: 85%;
+  margin: auto;
+}
+
+ul {
+  list-style: none;
+}
+
+.card-1 {
+  position: relative;
+  top: 0px;
+  right: 0px;
+  left: 0px;
+}
+
+.navbar {
+  background-color: #f5f3ff;
+  padding: 10px;
+  position: fixed;
+  top: 0px;
+  right: 0px;
+  left: 0px;
+  z-index: 1;
+}
+
+.navbar .brand {
+  width: 45%;
+  float: left;
+}
+
+.navbar .links {
+  width: 55%;
+  padding-top: 5px;
+  float: left;
+}
+
+.btn-1 a {
+  font-size: 18px;
+  text-decoration: none;
+  color: black;
+}
+
+.navbar .links li {
+  display: inline-block;
+  margin-left: 30px;
+  margin-right: 20px;
+}
+
+.item-1 a {
+  font-size: 18px;
+  color: blueviolet;
+  border-bottom: 2px solid blueviolet;
+}
+
+.navbar .links li a:hover {
+  color: blueviolet;
+  border-bottom: 2px solid blueviolet;
+}
+
+.navbar .brand span {
+  font-size: 22px;
+  font-weight: 600;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.navbar .brand img {
+  width: 40px;
+  background-color: blueviolet;
+  border-radius: 8px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.clear-fix {
+  clear: both;
+}
+
+.card-2 {
+  margin-top: 150px;
+}
+
+.card-2 .left {
+  border: 1px solid gray;
+  border-radius: 20px;
+  background-color: white;
+  text-align: center;
+  float: left;
+  width: 40%;
+  position: relative;
+}
+
+.card-2 .left img {
+  width: 100%;
+  border-radius: 6%;
+  padding: 15px;
+}
+
+.card-2 .right {
+  width: 60%;
+  padding-left: 100px;
+  float: left;
+}
+
+.card-2 .container .left span {
+  border: 2px solid blueviolet;
+  border-radius: 10px;
+  background-color: blueviolet;
+  color: white;
+  display: inline-block;
+  padding: 5px;
+  position: absolute;
+  top: 30px;
+  left: 30px;
+}
+
+.card-2 .container .right .demo {
+  background-color: #a684ff;
+  color: white;
+  font-weight: 600;
+  padding: 5px;
+  border-radius: 50px;
+  margin-right: 10px;
+}
+
+.card-2 .container .right h1 {
+  margin-top: 30px;
+}
+
+.card-2 .container .right h1 .demo1 {
+  display: inline-block;
+  color: #a684ff;
+  margin-left: 10px;
+}
+
+.card-2 .container .right .demo2 {
+  margin-top: 35px;
+  font-size: 22px;
+  line-height: 1.5;
+}
+
+.card-2 .container .right .demo3 {
+  margin-top: 30px;
+  font-size: 45px;
+  font-weight: 600;
+}
+
+.card-2 .container .right .demo3 del {
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.card-2 .container .right .demo3 span {
+  background-color: lightpink;
+  color: red;
+  border-radius: 50px;
+  padding: 5px;
+  font-size: 20px;
+  vertical-align: middle;
+}
+
+.card-2 .container .right .demo4 {
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+.demo5 a {
+  text-decoration: none;
+  color: white;
+}
+
+.card-2 .container .right button.demo5 {
+  display: inline-block;
+  vertical-align: middle;
+  margin-top: 20px;
+  background-color: blueviolet;
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  border-radius: 30px;
+  padding-top: 15px;
+  padding-left: 200px;
+  padding-bottom: 15px;
+  padding-right: 200px;
+}
+
+.card-2 .container .right button.demo5:hover {
+  padding-top: 17px;
+  padding-left: 205px;
+  padding-bottom: 17px;
+  padding-right: 205px;
+}
+
+.card-2 .container .right button.demo5 img {
+  width: 25px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.demo6 a {
+  text-decoration: none;
+  color: black;
+}
+
+.card-2 .container .right button.demo6 {
+  display: inline-block;
+  vertical-align: middle;
+  margin-top: 20px;
+  background-color: white;
+  color: black;
+  font-size: 20px;
+  font-weight: 600;
+  border-radius: 30px;
+  padding-top: 15px;
+  padding-left: 225px;
+  padding-bottom: 15px;
+  padding-right: 225px;
+}
+
+.card-2 .container .right button.demo6:hover {
+  padding-top: 20px;
+  padding-left: 230px;
+  padding-bottom: 17px;
+  padding-right: 230px;
+}
+
+.card-2 .container .right button.demo6 img {
+  width: 25px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* page 2 */
+
+.section-2 {
+  background-color: #f5f3ff;
+}
+
+.card-3 .container h2 {
+  text-align: center;
+  font-size: 32px;
+}
+
+.card-3 .container p {
+  text-align: center;
+  font-size: 20px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+.card-3 .container h2 .demo6 {
+  display: inline-block;
+  color: #a684ff;
+}
+
+.card-3 .container .child1 .demo7 {
+  display: block;
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  color: blueviolet;
+}
+
+.card-3 .container .child1 h3 {
+  font-size: 22px;
+}
+
+.card-3 .container .child1 p {
+  text-align: left;
+}
+
+.card-3 .container .child1 .demo8 {
+  font-size: 32px;
+  font-weight: 600;
+  color: darkslateblue;
+}
+
+.card-3 .container .child1 .demo9 {
+  display: block;
+  margin-top: 5px;
+}
+
+.card-3 .container .child1 {
+  width: 31.5%;
+  border-radius: 15px;
+  background-color: white;
+  padding: 15px;
+  margin-left: 21px;
+  margin-bottom: 25px;
+  float: left;
+}
+.card-3 .container .child1:hover {
+  padding-top: 5px;
+}
+.card-3 .container .child2 {
+  width: 31.5%;
+  border-radius: 15px;
+  background-color: white;
+  padding: 15px;
+  margin-left: 21px;
+  margin-bottom: 25px;
+  float: left;
+}
+.card-3 .container .child2:hover {
+  padding-top: 5px;
+}
+.card-3 .container .child3 {
+  width: 31.5%;
+  border-radius: 15px;
+  background-color: white;
+  padding: 15px;
+  margin-left: 21px;
+  margin-bottom: 25px;
+  float: left;
+}
+.card-3 .container .child3:hover {
+  padding-top: 15px;
+}
+.card-3 .container .child4 {
+  width: 31.5%;
+  border-radius: 15px;
+  background-color: white;
+  padding: 15px;
+  margin-left: 21px;
+  margin-bottom: 25px;
+  float: left;
+}
+.card-3 .container .child4:hover {
+  padding-top: 5px;
+}
+.card-3 .container .child5 {
+  width: 31.5%;
+  border-radius: 15px;
+  background-color: white;
+  float: left;
+  padding: 15px;
+  margin-left: 21px;
+  margin-bottom: 25px;
+  float: left;
+}
+.card-3 .container .child5:hover {
+  padding-top: 5px;
+}
+.card-3 .container .child6 {
+  width: 31.5%;
+  border-radius: 15px;
+  background-color: white;
+  padding: 15px;
+  margin-left: 21px;
+  margin-bottom: 25px;
+  float: left;
+}
+.card-3 .container .child6:hover {
+  padding-top: 5px;
+}
+
+.card-3 .container .child1 img {
+  width: 10%;
+  background-color: blueviolet;
+  border-radius: 10px;
+  padding: 10px;
+}
+.card-3 .container .child2 img {
+  width: 10%;
+  background-color: aqua;
+  border-radius: 10px;
+  padding: 10px;
+}
+.card-3 .container .child3 img {
+  width: 10%;
+  background-color: greenyellow;
+  border-radius: 10px;
+  padding: 10px;
+}
+.card-3 .container .child4 img {
+  width: 10%;
+  background-color: tan;
+  border-radius: 10px;
+  padding: 10px;
+}
+.card-3 .container .child5 img {
+  width: 10%;
+  background-color: skyblue;
+  border-radius: 10px;
+  padding: 10px;
+}
+.card-3 .container .child6 img {
+  width: 10%;
+  background-color: pink;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.card-3 .container .child2 .demo10 {
+  display: block;
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  color: aqua;
+}
+.card-3 .container .child3 .demo11 {
+  display: block;
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  color: greenyellow;
+}
+.card-3 .container .child4 .demo12 {
+  display: block;
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  color: tan;
+}
+.card-3 .container .child5 .demo13 {
+  display: block;
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  color: skyblue;
+}
+.card-3 .container .child6 .demo14 {
+  display: block;
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  color: pink;
+}
+
+.card-3 .container .child2 h3 {
+  font-size: 22px;
+}
+.card-3 .container .child3 h3 {
+  font-size: 22px;
+}
+.card-3 .container .child4 h3 {
+  font-size: 22px;
+}
+.card-3 .container .child5 h3 {
+  font-size: 22px;
+}
+.card-3 .container .child6 h3 {
+  font-size: 22px;
+}
+
+.card-3 .container .child2 p {
+  text-align: left;
+}
+.card-3 .container .child3 p {
+  font-size: 20px;
+  text-align: left;
+}
+.card-3 .container .child4 p {
+  font-size: 18px;
+  text-align: left;
+}
+.card-3 .container .child5 p {
+  text-align: left;
+}
+.card-3 .container .child6 p {
+  text-align: left;
+}
+
+.card-3 .container .child2 .demo15 {
+  font-size: 32px;
+  font-weight: 600;
+  color: darkslateblue;
+}
+.card-3 .container .child3 .demo16 {
+  font-size: 32px;
+  font-weight: 600;
+  color: darkslateblue;
+}
+.card-3 .container .child4 .demo17 {
+  font-size: 32px;
+  font-weight: 600;
+  color: darkslateblue;
+}
+.card-3 .container .child5 .demo18 {
+  font-size: 32px;
+  font-weight: 600;
+  color: darkslateblue;
+}
+.card-3 .container .child6 .demo19 {
+  font-size: 32px;
+  font-weight: 600;
+  color: darkslateblue;
+}
+
+.card-3 .container .child2 .demo20 {
+  display: block;
+  margin-top: 5px;
+}
+.card-3 .container .child3 .demo21 {
+  display: block;
+  margin-top: 5px;
+}
+.card-3 .container .child4 .demo22 {
+  display: block;
+  margin-top: 5px;
+}
+.card-3 .container .child5 .demo23 {
+  display: block;
+  margin-top: 5px;
+}
+.card-3 .container .child6 .demo24 {
+  display: block;
+  margin-top: 5px;
+}
+
+.card-4 {
+  margin-top: 20px;
+  padding-bottom: 60px;
+}
+
+.card-4 .container .last-card4 {
+  background-color: blueviolet;
+  border-radius: 15px;
+  padding: 15px;
+}
+
+.card-4 .container .last-card4 .left {
+  width: 75%;
+  color: white;
+  text-align: left;
+  padding: 15px;
+  float: left;
+}
+
+.card-4 .container .last-card4 .rightt {
+  width: 25%;
+  float: left;
+}
+
+.card-4 .container .last-card4 .right button {
+  display: inline-block;
+  margin-top: 30px;
+  background-color: white;
+  color: blueviolet;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 30px;
+  padding-top: 10px;
+  padding-left: 75px;
+  padding-bottom: 10px;
+  padding-right: 75px;
+}
+
+.card-4 .container .last-card4 .right button:hover {
+  background-color: aliceblue;
+}
+
+/* PAGE 3 */
+
+.page-3 {
+  margin-top: 50px;
+}
+
+.section-3 .container h2 {
+  text-align: center;
+  font-size: 32px;
+}
+
+.section-3 .container h2 span {
+  color: blueviolet;
+}
+
+.section-3 .container p {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 22px;
+}
+
+.section-3 .container .card-5 {
+  margin-top: 40px;
+}
+
+.section-3 .card-5 .left {
+  width: 30%;
+  border: 1px solid gray;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  float: left;
+}
+
+.section-3 .card-5 .right {
+  width: 70%;
+  float: left;
+}
+
+.section-3 .card-5 .left img {
+  width: 8%;
+}
+
+.section-3 .card-5 .left span {
+  display: block;
+  margin: 15px;
+  font-size: 45px;
+  font-weight: 600;
+}
+
+.section-3 .card-5 .left .rate span {
+  display: inline-block;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.section-3 .card-5 .left .rate img {
+  display: inline-block;
+  width: 5%;
+}
+
+.power-bar {
+  display: inline-block;
+  width: 200px;
+  height: 10px;
+  background-color: lightgray;
+  border: 1px solid #8a6d3b;
+  border-radius: 15px;
+  margin-left: 5px;
+}
+
+.golden-power {
+  height: 100%;
+  background-color: #f0b21a;
+  border-radius: 12px;
+}
+
+.section-3 .card-5 .left {
+  position: sticky;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  z-index: 0;
+}
+
+.section-3 .card-5 .left .quality-rate .left {
+  border: none;
+  width: 50%;
+  padding: 0px;
+  float: left;
+}
+.section-3 .card-5 .left .quality-rate .right {
+  width: 50%;
+  float: left;
+}
+
+.section-3 .card-5 .left .quality-rate .left span {
+  font-size: 25px;
+}
+
+.section-3 .card-5 .left .quality-rate .left p {
+  font-size: 16px;
+}
+.section-3 .card-5 .left .quality-rate .right span {
+  font-size: 25px;
+}
+
+.section-3 .card-5 .left .quality-rate .right p {
+  font-size: 16px;
+}
+
+.section-3 .card-5 .right .partition {
+  border: 1px solid gray;
+  border-radius: 15px;
+  text-align: left;
+  margin-left: 50px;
+  margin-bottom: 20px;
+}
+
+.section-3 .card-5 .right .partition .left {
+  width: 40%;
+  text-align: left;
+  border: none;
+  float: left;
+}
+
+.section-3 .card-5 .right .partition .right {
+  width: 60%;
+  float: left;
+}
+
+.section-3 .card-5 .right .partition .left .left-1 {
+  width: 25%;
+  float: left;
+}
+
+.section-3 .card-5 .right .partition .left .right-1 {
+  width: 75%;
+  float: left;
+}
+
+.section-3 .card-5 .right .partition .left .left-1 img {
+  width: 100%;
+  border-radius: 50%;
+}
+
+.section-3 .card-5 .right .partition .left .right-1 h3 {
+  margin-left: 30px;
+}
+
+.section-3 .card-5 .right .partition .left .right-1 p {
+  font-size: 16px;
+  font-weight: 400;
+  padding-left: 10px;
+}
+
+.section-3 .card-5 .right .partition .left .right-1 span {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.section-3 .card-5 .right .partition .left .right-1 .star-rate {
+  margin-left: 30px;
+}
+
+.section-3 .card-5 .right .partition .right {
+  text-align: right;
+  padding-right: 25px;
+}
+
+.section-3 .card-5 .right .partition .right p {
+  font-size: 16px;
+  background-color: #a684ff;
+  color: blueviolet;
+  border-radius: 15px;
+  width: 25%;
+  display: inline-block;
+}
+
+.section-3 .card-5 .right .partition .right span {
+  display: block;
+}
+
+.section-3 .card-5 .right .partition p {
+  font-size: 20px;
+  text-align: left;
+  margin-left: 22px;
+}
+
+.btn-3 a {
+  text-decoration: none;
+  color: white;
+}
+.btn-3 a:hover {
+  text-decoration: none;
+  color: blueviolet;
+}
+
+.section-3 .card-5 .right button {
+  background-color: blueviolet;
+  color: white;
+  padding-top: 15px;
+  padding-left: 30px;
+  padding-bottom: 15px;
+  padding-right: 30px;
+  font-size: 20px;
+  font-weight: 600;
+  border-radius: 25px;
+  margin-left: 50%;
+  transform: translateX(-50%);
+}
+
+.section-3 .card-5 .right button:hover {
+  background-color: white;
+  color: blueviolet;
+  border: 1px solid blueviolet;
+}
+
+/* PAGE 4 */
+
+.section-4 {
+  margin-top: 50px;
+  background-color: #f5f3ff;
+}
+
+.section-4 h2 {
+  padding-top: 50px;
+  text-align: center;
+}
+
+.section-4 h2 span {
+  color: blueviolet;
+}
+
+.section-4 p {
+  padding-top: 15px;
+  text-align: center;
+  font-size: 20px;
+}
+
+.our-products {
+  margin-top: 50px;
+}
+
+.our-products .category {
+  width: 25%;
+  float: left;
+  padding-right: 20px;
+}
+
+.our-products .product {
+  border: 1px solid gray;
+  border-radius: 15px;
+  background-color: white;
+  text-align: center;
+  position: relative;
+}
+
+.our-products .product img {
+  width: 100%;
+  border-radius: 10%;
+  padding: 15px;
+  transition: 0.5s all;
+}
+
+.our-products .product img:hover {
+  padding: 10px;
+}
+
+.our-products .product span {
+  border: 2px solid green;
+  border-radius: 10px;
+  background-color: green;
+  color: white;
+  display: inline-block;
+  padding: 5px;
+  position: absolute;
+  top: 30px;
+  left: 30px;
+}
+
+.our-products .product h3 {
+  text-align: left;
+  padding-left: 15px;
+}
+
+.our-products .product p {
+  font-size: 16px;
+  text-align: left;
+  padding-left: 15px;
+}
+
+.our-products .product .left {
+  width: 50%;
+  float: left;
+}
+
+.our-products .product .right {
+  width: 50%;
+  float: left;
+}
+
+.our-products .product .left p {
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.our-products .product .right button {
+  background-color: blueviolet;
+  color: white;
+  padding-top: 8px;
+  padding-left: 20px;
+  padding-bottom: 8px;
+  padding-right: 20px;
+  font-size: 15px;
+  font-weight: 400;
+  border-radius: 20px;
+  margin-top: 10px;
+}
+
+.our-products .product .btn-4 a {
+  text-decoration: none;
+  color: white;
+}
+
+.our-products .product .sp-2 {
+  border: 2px solid greenyellow;
+  border-radius: 10px;
+  background-color: greenyellow;
+  color: white;
+  display: inline-block;
+  padding: 5px;
+  position: absolute;
+  top: 30px;
+  left: 30px;
+}
+.our-products .product .sp-3 {
+  border: 2px solid skyblue;
+  border-radius: 10px;
+  background-color: skyblue;
+  color: white;
+  display: inline-block;
+  padding: 5px;
+  position: absolute;
+  top: 30px;
+  left: 30px;
+}
+.our-products .product .sp-4 {
+  border: 2px solid orange;
+  border-radius: 10px;
+  background-color: orange;
+  color: white;
+  display: inline-block;
+  padding: 5px;
+  position: absolute;
+  top: 30px;
+  left: 30px;
+}
+
+.btn-5 a {
+  text-decoration: none;
+  color: blueviolet;
+}
+.btn-5 a:hover {
+  text-decoration: none;
+  color: white;
+}
+
+.page-4 .section-4 button {
+  background-color: white;
+  color: blueviolet;
+  padding-top: 15px;
+  padding-left: 30px;
+  padding-bottom: 15px;
+  padding-right: 30px;
+  font-size: 20px;
+  font-weight: 600;
+  border-radius: 25px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.page-4 .section-4 button:hover {
+  background-color: blueviolet;
+  color: white;
+}
+
+.page-4 .section-4 button.btn-5 {
+  margin-left: 50%;
+  transform: translateX(-50%);
+}
+
+/* LAST SECTION */
+
+.last-section {
+  background-color: black;
+}
+
+.contact-us .contact {
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.contact {
+  width: 25%;
+  float: left;
+}
+
+.contact img {
+  width: 40px;
+  background-color: blueviolet;
+  border-radius: 10px;
+  padding: 10px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.contact h3 {
+  font-size: 22px;
+  color: white;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.contact p {
+  padding-top: 25px;
+  margin-bottom: 25px;
+  font-size: 20px;
+  line-height: 1.5;
+  color: white;
+}
+
+.contact img.facebook {
+  margin-right: 10px;
+  background-color: darkslategrey;
+}
+.contact img.facebook:hover {
+  background-color: blue;
+}
+
+.contact img.twitter {
+  margin-right: 10px;
+  background-color: darkslategrey;
+}
+.contact img.twitter:hover {
+  background-color: skyblue;
+}
+
+.contact img.instagram {
+  margin-right: 10px;
+  background-color: darkslategrey;
+}
+.contact img.instagram:hover {
+  background-color: tomato;
+}
+
+.contact img.youtube {
+  background-color: darkslategrey;
+}
+.contact img.youtube:hover {
+  background-color: red;
+}
+
+.contact .decore {
+  margin-left: 40px;
+  margin-bottom: 25px;
+}
+
+.contact ul li {
+  margin-bottom: 15px;
+}
+
+.contact ul a {
+  text-decoration: none;
+  color: darkgrey;
+  font-size: 20px;
+}
+
+.contact ul a:hover {
+  color: white;
+}
+
+.last-section .finish {
+  margin-top: 75px;
+  padding-bottom: 50px;
+}
+
+.last-section .finish .left {
+  width: 50%;
+  float: left;
+}
+
+.last-section .finish .right {
+  width: 50%;
+  text-align: right;
+  float: left;
+}
+
+.last-section .finish .left p {
+  color: white;
+}
+
+.last-section .finish .right img {
+  width: 100px;
+  background-color: white;
+  border-radius: 15px;
+  padding-top: 10px;
+  padding-left: 20px;
+  padding-bottom: 10px;
+  padding-right: 20px;
+  margin-right: 10px;
+}
+
+.last-section .finish .right .master {
+  width: 70px;
+}
